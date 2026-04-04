@@ -1,7 +1,5 @@
 fastapi
 uvicorn
 openai-whisper
-transformers
-torch
-scikit-learn
 python-multipart
+scikit-learn
